@@ -1,0 +1,19 @@
+# Secure Sensitive API Keys
+.env
+
+# Ignore Local Diagnostic/Troubleshooting Scripts
+count_words.py
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache Files
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
